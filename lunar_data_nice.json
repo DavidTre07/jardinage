@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-11-29T06:00:23.287032+01:00",
+  "generated_at": "2026-12-02T06:00:41.558095+01:00",
   "location": {
     "lat": "43:42:36.7",
     "lon": "7:15:43.2"
@@ -9,120 +9,6 @@
   "saints_glace_status": "",
   "traditional": [
     {
-      "date_iso": "2026-11-29",
-      "date_formatted": "Dimanche 29/11/2026",
-      "saints": [
-        "St-Hilaire",
-        "Ste-Illuminée",
-        "St-Saturnin"
-      ],
-      "phase_percentage": 69.7,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "07:41",
-      "sunset": "16:56",
-      "daylight_duration": "09:14:21 (-1min 35s)",
-      "moon_position_start": 126.65,
-      "moon_position_end": 140.83,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "19:09",
-          "constellation": "Cancer",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        },
-        {
-          "start_time": "19:09",
-          "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
-      "date_iso": "2026-11-30",
-      "date_formatted": "Lundi 30/11/2026",
-      "saints": [
-        "St-André, apôtre",
-        "Ste-Justine"
-      ],
-      "phase_percentage": 58.9,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "07:43",
-      "sunset": "16:55",
-      "daylight_duration": "09:12:49 (-1min 32s)",
-      "moon_position_start": 140.83,
-      "moon_position_end": 154.63,
-      "nodes_info": [
-        "NŒUD LUNAIRE (descendant) le 30/11 à 04h30 - Pas de jardinage de 00h30 à 08h30"
-      ],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:30",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        },
-        {
-          "start_time": "00:30",
-          "end_time": "08:30",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "JARDINAGE DÉCONSEILLÉ - Nœud lunaire en cours",
-          "seve_info": "Période d'influence du nœud lunaire, éviter tout travail au jardin",
-          "blocked": true
-        },
-        {
-          "start_time": "08:30",
-          "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
-      "date_iso": "2026-12-01",
-      "date_formatted": "Mardi 01/12/2026",
-      "saints": [
-        "St-Diodore",
-        "St-Eloi"
-      ],
-      "phase_percentage": 47.9,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "07:44",
-      "sunset": "16:55",
-      "daylight_duration": "09:11:21 (-1min 28s)",
-      "moon_position_start": 154.63,
-      "moon_position_end": 168.08,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-02",
       "date_formatted": "Mercredi 02/12/2026",
       "saints": [
@@ -506,6 +392,118 @@
           "constellation": "Capricorne",
           "signe": "Verseau",
           "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-14",
+      "date_formatted": "Lundi 14/12/2026",
+      "saints": [
+        "St-Jean de la Croix"
+      ],
+      "phase_percentage": 24.1,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "07:56",
+      "sunset": "16:54",
+      "daylight_duration": "08:58:07 (-35s)",
+      "moon_position_start": 314.86,
+      "moon_position_end": 326.81,
+      "nodes_info": [
+        "NŒUD LUNAIRE (ascendant) le 14/12 à 14h00 - Pas de jardinage de 10h00 à 18h00"
+      ],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "10:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "10:00",
+          "end_time": "18:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "JARDINAGE DÉCONSEILLÉ - Nœud lunaire en cours",
+          "seve_info": "Période d'influence du nœud lunaire, éviter tout travail au jardin",
+          "blocked": true
+        },
+        {
+          "start_time": "18:00",
+          "end_time": "00:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-15",
+      "date_formatted": "Mardi 15/12/2026",
+      "saints": [
+        "Ste-Marie Crucifiée de Rose",
+        "Ste-Ninon"
+      ],
+      "phase_percentage": 32.8,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "07:57",
+      "sunset": "16:54",
+      "daylight_duration": "08:57:36 (-31s)",
+      "moon_position_start": 326.81,
+      "moon_position_end": 338.96,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "06:20",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "06:20",
+          "end_time": "00:00",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-16",
+      "date_formatted": "Mercredi 16/12/2026",
+      "saints": [
+        "Ste-Adélaïde",
+        "St-Adon"
+      ],
+      "phase_percentage": 42.3,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "07:57",
+      "sunset": "16:55",
+      "daylight_duration": "08:57:09 (-26s)",
+      "moon_position_start": 338.96,
+      "moon_position_end": 351.38,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "00:00",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
           "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
@@ -514,120 +512,6 @@
   ],
   "constellation": [
     {
-      "date_iso": "2026-11-29",
-      "date_formatted": "Dimanche 29/11/2026",
-      "saints": [
-        "St-Hilaire",
-        "Ste-Illuminée",
-        "St-Saturnin"
-      ],
-      "phase_percentage": 69.7,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "07:41",
-      "sunset": "16:56",
-      "daylight_duration": "09:14:21 (-1min 35s)",
-      "moon_position_start": 126.65,
-      "moon_position_end": 140.83,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "19:09",
-          "constellation": "Cancer",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        },
-        {
-          "start_time": "19:09",
-          "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
-      "date_iso": "2026-11-30",
-      "date_formatted": "Lundi 30/11/2026",
-      "saints": [
-        "St-André, apôtre",
-        "Ste-Justine"
-      ],
-      "phase_percentage": 58.9,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "07:43",
-      "sunset": "16:55",
-      "daylight_duration": "09:12:49 (-1min 32s)",
-      "moon_position_start": 140.83,
-      "moon_position_end": 154.63,
-      "nodes_info": [
-        "NŒUD LUNAIRE (descendant) le 30/11 à 04h30 - Pas de jardinage de 00h30 à 08h30"
-      ],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:30",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        },
-        {
-          "start_time": "00:30",
-          "end_time": "08:30",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "JARDINAGE DÉCONSEILLÉ - Nœud lunaire en cours",
-          "seve_info": "Période d'influence du nœud lunaire, éviter tout travail au jardin",
-          "blocked": true
-        },
-        {
-          "start_time": "08:30",
-          "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Lion",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
-      "date_iso": "2026-12-01",
-      "date_formatted": "Mardi 01/12/2026",
-      "saints": [
-        "St-Diodore",
-        "St-Eloi"
-      ],
-      "phase_percentage": 47.9,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "07:44",
-      "sunset": "16:55",
-      "daylight_duration": "09:11:21 (-1min 28s)",
-      "moon_position_start": 154.63,
-      "moon_position_end": 168.08,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-02",
       "date_formatted": "Mercredi 02/12/2026",
       "saints": [
@@ -1011,6 +895,118 @@
           "constellation": "Capricorne",
           "signe": "Verseau",
           "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-14",
+      "date_formatted": "Lundi 14/12/2026",
+      "saints": [
+        "St-Jean de la Croix"
+      ],
+      "phase_percentage": 24.1,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "07:56",
+      "sunset": "16:54",
+      "daylight_duration": "08:58:07 (-35s)",
+      "moon_position_start": 314.86,
+      "moon_position_end": 326.81,
+      "nodes_info": [
+        "NŒUD LUNAIRE (ascendant) le 14/12 à 14h00 - Pas de jardinage de 10h00 à 18h00"
+      ],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "10:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "10:00",
+          "end_time": "18:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "JARDINAGE DÉCONSEILLÉ - Nœud lunaire en cours",
+          "seve_info": "Période d'influence du nœud lunaire, éviter tout travail au jardin",
+          "blocked": true
+        },
+        {
+          "start_time": "18:00",
+          "end_time": "00:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-15",
+      "date_formatted": "Mardi 15/12/2026",
+      "saints": [
+        "Ste-Marie Crucifiée de Rose",
+        "Ste-Ninon"
+      ],
+      "phase_percentage": 32.8,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "07:57",
+      "sunset": "16:54",
+      "daylight_duration": "08:57:36 (-31s)",
+      "moon_position_start": 326.81,
+      "moon_position_end": 338.96,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "06:20",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "06:20",
+          "end_time": "00:00",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-16",
+      "date_formatted": "Mercredi 16/12/2026",
+      "saints": [
+        "Ste-Adélaïde",
+        "St-Adon"
+      ],
+      "phase_percentage": 42.3,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "07:57",
+      "sunset": "16:55",
+      "daylight_duration": "08:57:09 (-26s)",
+      "moon_position_start": 338.96,
+      "moon_position_end": 351.38,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "00:00",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
           "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
