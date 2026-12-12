@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-11T06:00:57.268190+01:00",
+  "generated_at": "2026-12-12T06:00:52.041004+01:00",
   "location": {
     "lat": "45:45:50.4",
     "lon": "4:50:08.5"
@@ -8,34 +8,6 @@
   "show_saints_glace": false,
   "saints_glace_status": "",
   "traditional": [
-    {
-      "date_iso": "2026-12-11",
-      "date_formatted": "Vendredi 11/12/2026",
-      "saints": [
-        "St-Damasse 1er",
-        "St-Daniel le Stylite"
-      ],
-      "phase_percentage": 5.3,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:11",
-      "sunset": "16:56",
-      "daylight_duration": "08:45:27 (-53s)",
-      "moon_position_start": 279.42,
-      "moon_position_end": 291.22,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Sagittaire",
-          "signe": "Capricorne",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
     {
       "date_iso": "2026-12-12",
       "date_formatted": "Samedi 12/12/2026",
@@ -517,37 +489,37 @@
           "blocked": false
         }
       ]
-    }
-  ],
-  "constellation": [
+    },
     {
-      "date_iso": "2026-12-11",
-      "date_formatted": "Vendredi 11/12/2026",
+      "date_iso": "2026-12-26",
+      "date_formatted": "Samedi 26/12/2026",
       "saints": [
-        "St-Damasse 1er",
-        "St-Daniel le Stylite"
+        "St-Denys",
+        "St-Etienne de Protomartyr"
       ],
-      "phase_percentage": 5.3,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:11",
-      "sunset": "16:56",
-      "daylight_duration": "08:45:27 (-53s)",
-      "moon_position_start": 279.42,
-      "moon_position_end": 291.22,
+      "phase_percentage": 91.5,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:20",
+      "sunset": "17:02",
+      "daylight_duration": "08:41:54 (+20s)",
+      "moon_position_start": 120.75,
+      "moon_position_end": 135.62,
       "nodes_info": [],
       "periods": [
         {
           "start_time": "00:00",
           "end_time": "00:00",
-          "constellation": "Sagittaire",
-          "signe": "Capricorne",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "constellation": "Cancer",
+          "signe": "Lion",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
           "blocked": false
         }
       ]
-    },
+    }
+  ],
+  "constellation": [
     {
       "date_iso": "2026-12-12",
       "date_formatted": "Samedi 12/12/2026",
@@ -1021,6 +993,34 @@
         },
         {
           "start_time": "22:48",
+          "end_time": "00:00",
+          "constellation": "Cancer",
+          "signe": "Lion",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2026-12-26",
+      "date_formatted": "Samedi 26/12/2026",
+      "saints": [
+        "St-Denys",
+        "St-Etienne de Protomartyr"
+      ],
+      "phase_percentage": 91.5,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:20",
+      "sunset": "17:02",
+      "daylight_duration": "08:41:54 (+20s)",
+      "moon_position_start": 120.75,
+      "moon_position_end": 135.62,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
           "end_time": "00:00",
           "constellation": "Cancer",
           "signe": "Lion",
