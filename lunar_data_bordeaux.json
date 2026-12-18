@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-17T06:00:24.290094+01:00",
+  "generated_at": "2026-12-18T06:00:21.244803+01:00",
   "location": {
     "lat": "44:50:16.1",
     "lon": "-0:34:45.1"
@@ -8,44 +8,6 @@
   "show_saints_glace": false,
   "saints_glace_status": "",
   "traditional": [
-    {
-      "date_iso": "2026-12-17",
-      "date_formatted": "Jeudi 17/12/2026",
-      "saints": [
-        "St-Calanique",
-        "St-Judicaà«l",
-        "Ste-Olympiade"
-      ],
-      "phase_percentage": 52.4,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:34",
-      "sunset": "17:22",
-      "daylight_duration": "08:48:42 (-23s)",
-      "moon_position_start": 351.38,
-      "moon_position_end": 4.16,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "16:16",
-          "constellation": "Verseau",
-          "signe": "Poissons",
-          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        },
-        {
-          "start_time": "16:16",
-          "end_time": "00:00",
-          "constellation": "Poissons",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
     {
       "date_iso": "2026-12-18",
       "date_formatted": "Vendredi 18/12/2026",
@@ -517,47 +479,39 @@
           "blocked": false
         }
       ]
-    }
-  ],
-  "constellation": [
+    },
     {
-      "date_iso": "2026-12-17",
-      "date_formatted": "Jeudi 17/12/2026",
+      "date_iso": "2027-01-01",
+      "date_formatted": "Vendredi 01/01/2027",
       "saints": [
-        "St-Calanique",
-        "St-Judicaà«l",
-        "Ste-Olympiade"
+        "Jour de l'an ",
+        "Ste-Marie Mère de Dieu",
+        "Ste-Euphrosine",
+        "St-Odilon"
       ],
-      "phase_percentage": 52.4,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:34",
-      "sunset": "17:22",
-      "daylight_duration": "08:48:42 (-23s)",
-      "moon_position_start": 351.38,
-      "moon_position_end": 4.16,
+      "phase_percentage": 33.4,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:39",
+      "sunset": "17:32",
+      "daylight_duration": "08:52:27 (+48s)",
+      "moon_position_start": 203.71,
+      "moon_position_end": 216.24,
       "nodes_info": [],
       "periods": [
         {
           "start_time": "00:00",
-          "end_time": "16:16",
-          "constellation": "Verseau",
-          "signe": "Poissons",
-          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        },
-        {
-          "start_time": "16:16",
           "end_time": "00:00",
-          "constellation": "Poissons",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "constellation": "Vierge",
+          "signe": "Balance",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
           "blocked": false
         }
       ]
-    },
+    }
+  ],
+  "constellation": [
     {
       "date_iso": "2026-12-18",
       "date_formatted": "Vendredi 18/12/2026",
@@ -1017,6 +971,36 @@
       "daylight_duration": "08:51:39 (+43s)",
       "moon_position_start": 190.88,
       "moon_position_end": 203.71,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "00:00",
+          "constellation": "Vierge",
+          "signe": "Balance",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-01",
+      "date_formatted": "Vendredi 01/01/2027",
+      "saints": [
+        "Jour de l'an ",
+        "Ste-Marie Mère de Dieu",
+        "Ste-Euphrosine",
+        "St-Odilon"
+      ],
+      "phase_percentage": 33.4,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:39",
+      "sunset": "17:32",
+      "daylight_duration": "08:52:27 (+48s)",
+      "moon_position_start": 203.71,
+      "moon_position_end": 216.24,
       "nodes_info": [],
       "periods": [
         {
