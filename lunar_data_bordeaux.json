@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-18T06:00:21.244803+01:00",
+  "generated_at": "2026-12-19T06:01:36.843260+01:00",
   "location": {
     "lat": "44:50:16.1",
     "lon": "-0:34:45.1"
@@ -9,34 +9,6 @@
   "saints_glace_status": "",
   "traditional": [
     {
-      "date_iso": "2026-12-18",
-      "date_formatted": "Vendredi 18/12/2026",
-      "saints": [
-        "St-Gatien",
-        "St-Zozime"
-      ],
-      "phase_percentage": 62.7,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:34",
-      "sunset": "17:23",
-      "daylight_duration": "08:48:24 (-18s)",
-      "moon_position_start": 4.16,
-      "moon_position_end": 17.37,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Poissons",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-19",
       "date_formatted": "Samedi 19/12/2026",
       "saints": [
@@ -505,6 +477,45 @@
           "constellation": "Vierge",
           "signe": "Balance",
           "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-02",
+      "date_formatted": "Samedi 02/01/2027",
+      "saints": [
+        "St-Adélard (ou Adalhard)",
+        "St-Basile le Grand",
+        "St-Grégoire de Nazianze (le Jeune)",
+        "St-Macaire le Jeune"
+      ],
+      "phase_percentage": 24.5,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:39",
+      "sunset": "17:32",
+      "daylight_duration": "08:53:19 (+52s)",
+      "moon_position_start": 216.24,
+      "moon_position_end": 228.53,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "03:25",
+          "constellation": "Vierge",
+          "signe": "Scorpion",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        },
+        {
+          "start_time": "03:25",
+          "end_time": "00:00",
+          "constellation": "Balance",
+          "signe": "Scorpion",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
           "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
           "blocked": false
         }
@@ -513,34 +524,6 @@
   ],
   "constellation": [
     {
-      "date_iso": "2026-12-18",
-      "date_formatted": "Vendredi 18/12/2026",
-      "saints": [
-        "St-Gatien",
-        "St-Zozime"
-      ],
-      "phase_percentage": 62.7,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:34",
-      "sunset": "17:23",
-      "daylight_duration": "08:48:24 (-18s)",
-      "moon_position_start": 4.16,
-      "moon_position_end": 17.37,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Poissons",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-19",
       "date_formatted": "Samedi 19/12/2026",
       "saints": [
@@ -1009,6 +992,45 @@
           "constellation": "Vierge",
           "signe": "Balance",
           "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-02",
+      "date_formatted": "Samedi 02/01/2027",
+      "saints": [
+        "St-Adélard (ou Adalhard)",
+        "St-Basile le Grand",
+        "St-Grégoire de Nazianze (le Jeune)",
+        "St-Macaire le Jeune"
+      ],
+      "phase_percentage": 24.5,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:39",
+      "sunset": "17:32",
+      "daylight_duration": "08:53:19 (+52s)",
+      "moon_position_start": 216.24,
+      "moon_position_end": 228.53,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "03:25",
+          "constellation": "Vierge",
+          "signe": "Scorpion",
+          "recommendation": "Actions favorables aux légumes racines.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        },
+        {
+          "start_time": "03:25",
+          "end_time": "00:00",
+          "constellation": "Balance",
+          "signe": "Scorpion",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
           "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
           "blocked": false
         }
