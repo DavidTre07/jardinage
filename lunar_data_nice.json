@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-19T06:01:37.365573+01:00",
+  "generated_at": "2026-12-20T06:01:03.552418+01:00",
   "location": {
     "lat": "43:42:36.7",
     "lon": "7:15:43.2"
@@ -8,43 +8,6 @@
   "show_saints_glace": false,
   "saints_glace_status": "",
   "traditional": [
-    {
-      "date_iso": "2026-12-19",
-      "date_formatted": "Samedi 19/12/2026",
-      "saints": [
-        "St-Nemèse",
-        "St-Urbain IV"
-      ],
-      "phase_percentage": 72.7,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "07:59",
-      "sunset": "16:56",
-      "daylight_duration": "08:56:16 (-13s)",
-      "moon_position_start": 17.37,
-      "moon_position_end": 31.08,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "16:57",
-          "constellation": "Poissons",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        },
-        {
-          "start_time": "16:57",
-          "end_time": "00:00",
-          "constellation": "Bélier",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
     {
       "date_iso": "2026-12-20",
       "date_formatted": "Dimanche 20/12/2026",
@@ -520,46 +483,38 @@
           "blocked": false
         }
       ]
-    }
-  ],
-  "constellation": [
+    },
     {
-      "date_iso": "2026-12-19",
-      "date_formatted": "Samedi 19/12/2026",
+      "date_iso": "2027-01-03",
+      "date_formatted": "Dimanche 03/01/2027",
       "saints": [
-        "St-Nemèse",
-        "St-Urbain IV"
+        "Ste-Bertille",
+        "St-Daniel",
+        "Ste-Geneviève"
       ],
-      "phase_percentage": 72.7,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "07:59",
-      "sunset": "16:56",
-      "daylight_duration": "08:56:16 (-13s)",
-      "moon_position_start": 17.37,
-      "moon_position_end": 31.08,
+      "phase_percentage": 16.6,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:04",
+      "sunset": "17:06",
+      "daylight_duration": "09:02:04 (+54s)",
+      "moon_position_start": 228.53,
+      "moon_position_end": 240.65,
       "nodes_info": [],
       "periods": [
         {
           "start_time": "00:00",
-          "end_time": "16:57",
-          "constellation": "Poissons",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes feuilles.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        },
-        {
-          "start_time": "16:57",
           "end_time": "00:00",
-          "constellation": "Bélier",
-          "signe": "Bélier",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "constellation": "Balance",
+          "signe": "Scorpion",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
           "blocked": false
         }
       ]
-    },
+    }
+  ],
+  "constellation": [
     {
       "date_iso": "2026-12-20",
       "date_formatted": "Dimanche 20/12/2026",
@@ -1027,6 +982,35 @@
         },
         {
           "start_time": "03:25",
+          "end_time": "00:00",
+          "constellation": "Balance",
+          "signe": "Scorpion",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-03",
+      "date_formatted": "Dimanche 03/01/2027",
+      "saints": [
+        "Ste-Bertille",
+        "St-Daniel",
+        "Ste-Geneviève"
+      ],
+      "phase_percentage": 16.6,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:04",
+      "sunset": "17:06",
+      "daylight_duration": "09:02:04 (+54s)",
+      "moon_position_start": 228.53,
+      "moon_position_end": 240.65,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
           "end_time": "00:00",
           "constellation": "Balance",
           "signe": "Scorpion",
