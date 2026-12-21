@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-20T06:00:59.382529+01:00",
+  "generated_at": "2026-12-21T06:01:04.698693+01:00",
   "location": {
     "lat": "45:45:50.4",
     "lon": "4:50:08.5"
@@ -9,34 +9,6 @@
   "saints_glace_status": "",
   "traditional": [
     {
-      "date_iso": "2026-12-20",
-      "date_formatted": "Dimanche 20/12/2026",
-      "saints": [
-        "St-Ammon",
-        "St-Théophile"
-      ],
-      "phase_percentage": 82.0,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:17",
-      "sunset": "16:58",
-      "daylight_duration": "08:41:05 (-9s)",
-      "moon_position_start": 31.08,
-      "moon_position_end": 45.28,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Bélier",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-21",
       "date_formatted": "Lundi 21/12/2026",
       "saints": [
@@ -509,6 +481,54 @@
           "signe": "Scorpion",
           "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
           "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-04",
+      "date_formatted": "Lundi 04/01/2027",
+      "saints": [
+        "Ste-Angèle de Foligno",
+        "St-Grégoire de Langres",
+        "St-Marcien",
+        "St-Robert de Reims"
+      ],
+      "phase_percentage": 10.2,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:21",
+      "sunset": "17:09",
+      "daylight_duration": "08:48:38 (+1min 3s)",
+      "moon_position_start": 240.65,
+      "moon_position_end": 252.64,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "00:41",
+          "constellation": "Balance",
+          "signe": "Sagittaire",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        },
+        {
+          "start_time": "00:41",
+          "end_time": "14:41",
+          "constellation": "Scorpion",
+          "signe": "Sagittaire",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        },
+        {
+          "start_time": "14:41",
+          "end_time": "00:00",
+          "constellation": "Serpentaire",
+          "signe": "Sagittaire",
+          "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
+          "seve_info": "",
           "blocked": false
         }
       ]
@@ -516,34 +536,6 @@
   ],
   "constellation": [
     {
-      "date_iso": "2026-12-20",
-      "date_formatted": "Dimanche 20/12/2026",
-      "saints": [
-        "St-Ammon",
-        "St-Théophile"
-      ],
-      "phase_percentage": 82.0,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:17",
-      "sunset": "16:58",
-      "daylight_duration": "08:41:05 (-9s)",
-      "moon_position_start": 31.08,
-      "moon_position_end": 45.28,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Bélier",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-21",
       "date_formatted": "Lundi 21/12/2026",
       "saints": [
@@ -1016,6 +1008,54 @@
           "signe": "Scorpion",
           "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
           "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-04",
+      "date_formatted": "Lundi 04/01/2027",
+      "saints": [
+        "Ste-Angèle de Foligno",
+        "St-Grégoire de Langres",
+        "St-Marcien",
+        "St-Robert de Reims"
+      ],
+      "phase_percentage": 10.2,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:21",
+      "sunset": "17:09",
+      "daylight_duration": "08:48:38 (+1min 3s)",
+      "moon_position_start": 240.65,
+      "moon_position_end": 252.64,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "00:41",
+          "constellation": "Balance",
+          "signe": "Sagittaire",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        },
+        {
+          "start_time": "00:41",
+          "end_time": "14:41",
+          "constellation": "Scorpion",
+          "signe": "Sagittaire",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "blocked": false
+        },
+        {
+          "start_time": "14:41",
+          "end_time": "00:00",
+          "constellation": "Serpentaire",
+          "signe": "Sagittaire",
+          "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
+          "seve_info": "",
           "blocked": false
         }
       ]
