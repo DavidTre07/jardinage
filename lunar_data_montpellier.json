@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-21T06:01:07.874851+01:00",
+  "generated_at": "2026-12-22T06:01:03.647210+01:00",
   "location": {
     "lat": "43:36:39.6",
     "lon": "3:52:36.1"
@@ -8,45 +8,6 @@
   "show_saints_glace": false,
   "saints_glace_status": "",
   "traditional": [
-    {
-      "date_iso": "2026-12-21",
-      "date_formatted": "Lundi 21/12/2026",
-      "saints": [
-        "St-Dioscore",
-        "St-Honorat de Toulouse",
-        "St-Pierre Casinius",
-        "St-Thémistocle"
-      ],
-      "phase_percentage": 90.0,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:14",
-      "sunset": "17:10",
-      "daylight_duration": "08:56:45 (-3s)",
-      "moon_position_start": 45.28,
-      "moon_position_end": 59.96,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "14:20",
-          "constellation": "Bélier",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        },
-        {
-          "start_time": "14:20",
-          "end_time": "00:00",
-          "constellation": "Taureau",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
     {
       "date_iso": "2026-12-22",
       "date_formatted": "Mardi 22/12/2026",
@@ -532,48 +493,37 @@
           "blocked": false
         }
       ]
-    }
-  ],
-  "constellation": [
+    },
     {
-      "date_iso": "2026-12-21",
-      "date_formatted": "Lundi 21/12/2026",
+      "date_iso": "2027-01-05",
+      "date_formatted": "Mardi 05/01/2027",
       "saints": [
-        "St-Dioscore",
-        "St-Honorat de Toulouse",
-        "St-Pierre Casinius",
-        "St-Thémistocle"
+        "Ste-Emilienne",
+        "St-Télesphore"
       ],
-      "phase_percentage": 90.0,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:14",
-      "sunset": "17:10",
-      "daylight_duration": "08:56:45 (-3s)",
-      "moon_position_start": 45.28,
-      "moon_position_end": 59.96,
+      "phase_percentage": 5.2,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:17",
+      "sunset": "17:22",
+      "daylight_duration": "09:04:45 (+1min 2s)",
+      "moon_position_start": 252.64,
+      "moon_position_end": 264.54,
       "nodes_info": [],
       "periods": [
         {
           "start_time": "00:00",
-          "end_time": "14:20",
-          "constellation": "Bélier",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        },
-        {
-          "start_time": "14:20",
           "end_time": "00:00",
-          "constellation": "Taureau",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "constellation": "Serpentaire",
+          "signe": "Sagittaire",
+          "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
+          "seve_info": "",
           "blocked": false
         }
       ]
-    },
+    }
+  ],
+  "constellation": [
     {
       "date_iso": "2026-12-22",
       "date_formatted": "Mardi 22/12/2026",
@@ -1051,6 +1001,34 @@
         },
         {
           "start_time": "14:41",
+          "end_time": "00:00",
+          "constellation": "Serpentaire",
+          "signe": "Sagittaire",
+          "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
+          "seve_info": "",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-05",
+      "date_formatted": "Mardi 05/01/2027",
+      "saints": [
+        "Ste-Emilienne",
+        "St-Télesphore"
+      ],
+      "phase_percentage": 5.2,
+      "cycle_trajectoire": "Lune Descendante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:17",
+      "sunset": "17:22",
+      "daylight_duration": "09:04:45 (+1min 2s)",
+      "moon_position_start": 252.64,
+      "moon_position_end": 264.54,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
           "end_time": "00:00",
           "constellation": "Serpentaire",
           "signe": "Sagittaire",
