@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-22T06:01:04.159781+01:00",
+  "generated_at": "2026-12-23T06:01:06.417568+01:00",
   "location": {
     "lat": "44:50:16.1",
     "lon": "-0:34:45.1"
@@ -9,35 +9,6 @@
   "saints_glace_status": "",
   "traditional": [
     {
-      "date_iso": "2026-12-22",
-      "date_formatted": "Mardi 22/12/2026",
-      "saints": [
-        "St-Flavien",
-        "Ste-Françoise-Xavière Cabrini",
-        "St-Zénon"
-      ],
-      "phase_percentage": 96.0,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:36",
-      "sunset": "17:24",
-      "daylight_duration": "08:47:58 (0s)",
-      "moon_position_start": 59.96,
-      "moon_position_end": 75.01,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Taureau",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-23",
       "date_formatted": "Mercredi 23/12/2026",
       "saints": [
@@ -518,6 +489,46 @@
           "signe": "Sagittaire",
           "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
           "seve_info": "",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-06",
+      "date_formatted": "Mercredi 06/01/2027",
+      "saints": [
+        "St-Balthazar",
+        "St-Gaspard",
+        "St-Guérin",
+        "St-Melaine de Rennes",
+        "St-Melchior"
+      ],
+      "phase_percentage": 1.8,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:39",
+      "sunset": "17:36",
+      "daylight_duration": "08:57:34 (+1min 10s)",
+      "moon_position_start": 264.54,
+      "moon_position_end": 276.38,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "02:57",
+          "constellation": "Serpentaire",
+          "signe": "Sagittaire",
+          "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
+          "seve_info": "",
+          "blocked": false
+        },
+        {
+          "start_time": "02:57",
+          "end_time": "00:00",
+          "constellation": "Sagittaire",
+          "signe": "Sagittaire",
+          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
       ]
@@ -525,35 +536,6 @@
   ],
   "constellation": [
     {
-      "date_iso": "2026-12-22",
-      "date_formatted": "Mardi 22/12/2026",
-      "saints": [
-        "St-Flavien",
-        "Ste-Françoise-Xavière Cabrini",
-        "St-Zénon"
-      ],
-      "phase_percentage": 96.0,
-      "cycle_trajectoire": "Lune Montante",
-      "cycle_illumination": "Lune Croissante",
-      "sunrise": "08:36",
-      "sunset": "17:24",
-      "daylight_duration": "08:47:58 (0s)",
-      "moon_position_start": 59.96,
-      "moon_position_end": 75.01,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Taureau",
-          "signe": "Taureau",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-23",
       "date_formatted": "Mercredi 23/12/2026",
       "saints": [
@@ -1034,6 +1016,46 @@
           "signe": "Sagittaire",
           "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
           "seve_info": "",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-06",
+      "date_formatted": "Mercredi 06/01/2027",
+      "saints": [
+        "St-Balthazar",
+        "St-Gaspard",
+        "St-Guérin",
+        "St-Melaine de Rennes",
+        "St-Melchior"
+      ],
+      "phase_percentage": 1.8,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Décroissante",
+      "sunrise": "08:39",
+      "sunset": "17:36",
+      "daylight_duration": "08:57:34 (+1min 10s)",
+      "moon_position_start": 264.54,
+      "moon_position_end": 276.38,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "02:57",
+          "constellation": "Serpentaire",
+          "signe": "Sagittaire",
+          "recommendation": "Période de repos et guérison, pas de jardinage recommandé.",
+          "seve_info": "",
+          "blocked": false
+        },
+        {
+          "start_time": "02:57",
+          "end_time": "00:00",
+          "constellation": "Sagittaire",
+          "signe": "Sagittaire",
+          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
       ]
