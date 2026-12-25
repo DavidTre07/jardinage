@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-24T06:01:02.421638+01:00",
+  "generated_at": "2026-12-25T06:01:05.894097+01:00",
   "location": {
     "lat": "43:36:39.6",
     "lon": "3:52:36.1"
@@ -9,36 +9,6 @@
   "saints_glace_status": "",
   "traditional": [
     {
-      "date_iso": "2026-12-24",
-      "date_formatted": "Jeudi 24/12/2026",
-      "saints": [
-        "Ste-Adèle",
-        "St-Delphin",
-        "Ste-Irmine",
-        "St-Métrobe"
-      ],
-      "phase_percentage": 99.7,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:15",
-      "sunset": "17:12",
-      "daylight_duration": "08:57:00 (+9s)",
-      "moon_position_start": 90.28,
-      "moon_position_end": 105.58,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Gémeaux",
-          "signe": "Cancer",
-          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-25",
       "date_formatted": "Vendredi 25/12/2026",
       "saints": [
@@ -520,6 +490,43 @@
           "constellation": "Sagittaire",
           "signe": "Capricorne",
           "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-08",
+      "date_formatted": "Vendredi 08/01/2027",
+      "saints": [
+        "Ste-Gudule",
+        "St-Lucien"
+      ],
+      "phase_percentage": 0.4,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:17",
+      "sunset": "17:25",
+      "daylight_duration": "09:08:17 (+1min 14s)",
+      "moon_position_start": 288.2,
+      "moon_position_end": 300.02,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "23:57",
+          "constellation": "Sagittaire",
+          "signe": "Capricorne",
+          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "23:57",
+          "end_time": "00:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
           "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
@@ -528,36 +535,6 @@
   ],
   "constellation": [
     {
-      "date_iso": "2026-12-24",
-      "date_formatted": "Jeudi 24/12/2026",
-      "saints": [
-        "Ste-Adèle",
-        "St-Delphin",
-        "Ste-Irmine",
-        "St-Métrobe"
-      ],
-      "phase_percentage": 99.7,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:15",
-      "sunset": "17:12",
-      "daylight_duration": "08:57:00 (+9s)",
-      "moon_position_start": 90.28,
-      "moon_position_end": 105.58,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Gémeaux",
-          "signe": "Cancer",
-          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-25",
       "date_formatted": "Vendredi 25/12/2026",
       "saints": [
@@ -1039,6 +1016,43 @@
           "constellation": "Sagittaire",
           "signe": "Capricorne",
           "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-08",
+      "date_formatted": "Vendredi 08/01/2027",
+      "saints": [
+        "Ste-Gudule",
+        "St-Lucien"
+      ],
+      "phase_percentage": 0.4,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:17",
+      "sunset": "17:25",
+      "daylight_duration": "09:08:17 (+1min 14s)",
+      "moon_position_start": 288.2,
+      "moon_position_end": 300.02,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "23:57",
+          "constellation": "Sagittaire",
+          "signe": "Capricorne",
+          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "23:57",
+          "end_time": "00:00",
+          "constellation": "Capricorne",
+          "signe": "Verseau",
+          "recommendation": "Actions favorables aux légumes racines.",
           "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
