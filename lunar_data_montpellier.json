@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-28T06:01:05.253612+01:00",
+  "generated_at": "2026-12-29T06:02:13.931276+01:00",
   "location": {
     "lat": "43:36:39.6",
     "lon": "3:52:36.1"
@@ -8,33 +8,6 @@
   "show_saints_glace": false,
   "saints_glace_status": "",
   "traditional": [
-    {
-      "date_iso": "2026-12-28",
-      "date_formatted": "Lundi 28/12/2026",
-      "saints": [
-        "Sts-Innocents"
-      ],
-      "phase_percentage": 74.5,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:16",
-      "sunset": "17:15",
-      "daylight_duration": "08:58:24 (+27s)",
-      "moon_position_start": 150.09,
-      "moon_position_end": 164.12,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
     {
       "date_iso": "2026-12-29",
       "date_formatted": "Mardi 29/12/2026",
@@ -522,36 +495,38 @@
           "blocked": false
         }
       ]
-    }
-  ],
-  "constellation": [
+    },
     {
-      "date_iso": "2026-12-28",
-      "date_formatted": "Lundi 28/12/2026",
+      "date_iso": "2027-01-12",
+      "date_formatted": "Mardi 12/01/2027",
       "saints": [
-        "Sts-Innocents"
+        "St-Arcade",
+        "Ste-Césarie",
+        "Ste-Tatienne (ou Tatiana)"
       ],
-      "phase_percentage": 74.5,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:16",
-      "sunset": "17:15",
-      "daylight_duration": "08:58:24 (+27s)",
-      "moon_position_start": 150.09,
-      "moon_position_end": 164.12,
+      "phase_percentage": 18.2,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:15",
+      "sunset": "17:29",
+      "daylight_duration": "09:13:55 (+1min 29s)",
+      "moon_position_start": 335.87,
+      "moon_position_end": 348.09,
       "nodes_info": [],
       "periods": [
         {
           "start_time": "00:00",
           "end_time": "00:00",
-          "constellation": "Lion",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
       ]
-    },
+    }
+  ],
+  "constellation": [
     {
       "date_iso": "2026-12-29",
       "date_formatted": "Mardi 29/12/2026",
@@ -1031,6 +1006,35 @@
         },
         {
           "start_time": "12:21",
+          "end_time": "00:00",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-12",
+      "date_formatted": "Mardi 12/01/2027",
+      "saints": [
+        "St-Arcade",
+        "Ste-Césarie",
+        "Ste-Tatienne (ou Tatiana)"
+      ],
+      "phase_percentage": 18.2,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:15",
+      "sunset": "17:29",
+      "daylight_duration": "09:13:55 (+1min 29s)",
+      "moon_position_start": 335.87,
+      "moon_position_end": 348.09,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
           "end_time": "00:00",
           "constellation": "Verseau",
           "signe": "Poissons",
