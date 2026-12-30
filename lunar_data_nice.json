@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-29T06:02:15.006693+01:00",
+  "generated_at": "2026-12-30T06:01:13.631263+01:00",
   "location": {
     "lat": "43:42:36.7",
     "lon": "7:15:43.2"
@@ -9,43 +9,6 @@
   "saints_glace_status": "",
   "traditional": [
     {
-      "date_iso": "2026-12-29",
-      "date_formatted": "Mardi 29/12/2026",
-      "saints": [
-        "St-David",
-        "St-Thomas Becket"
-      ],
-      "phase_percentage": 64.2,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:03",
-      "sunset": "17:02",
-      "daylight_duration": "08:58:15 (+32s)",
-      "moon_position_start": 164.12,
-      "moon_position_end": 177.71,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "17:22",
-          "constellation": "Lion",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        },
-        {
-          "start_time": "17:22",
-          "end_time": "00:00",
-          "constellation": "Vierge",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-30",
       "date_formatted": "Mercredi 30/12/2026",
       "saints": [
@@ -520,6 +483,43 @@
           "constellation": "Verseau",
           "signe": "Poissons",
           "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-13",
+      "date_formatted": "Mercredi 13/01/2027",
+      "saints": [
+        "St-Hilaire de Poitiers",
+        "St-Léonce de Césarée"
+      ],
+      "phase_percentage": 26.4,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:02",
+      "sunset": "17:17",
+      "daylight_duration": "09:14:50 (+1min 33s)",
+      "moon_position_start": 348.09,
+      "moon_position_end": 0.55,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "22:57",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "22:57",
+          "end_time": "00:00",
+          "constellation": "Poissons",
+          "signe": "Bélier",
+          "recommendation": "Actions favorables aux légumes feuilles.",
           "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
@@ -528,43 +528,6 @@
   ],
   "constellation": [
     {
-      "date_iso": "2026-12-29",
-      "date_formatted": "Mardi 29/12/2026",
-      "saints": [
-        "St-David",
-        "St-Thomas Becket"
-      ],
-      "phase_percentage": 64.2,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:03",
-      "sunset": "17:02",
-      "daylight_duration": "08:58:15 (+32s)",
-      "moon_position_start": 164.12,
-      "moon_position_end": 177.71,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "17:22",
-          "constellation": "Lion",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes fruits, graines et arbres fruitiers.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        },
-        {
-          "start_time": "17:22",
-          "end_time": "00:00",
-          "constellation": "Vierge",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2026-12-30",
       "date_formatted": "Mercredi 30/12/2026",
       "saints": [
@@ -1039,6 +1002,43 @@
           "constellation": "Verseau",
           "signe": "Poissons",
           "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-13",
+      "date_formatted": "Mercredi 13/01/2027",
+      "saints": [
+        "St-Hilaire de Poitiers",
+        "St-Léonce de Césarée"
+      ],
+      "phase_percentage": 26.4,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:02",
+      "sunset": "17:17",
+      "daylight_duration": "09:14:50 (+1min 33s)",
+      "moon_position_start": 348.09,
+      "moon_position_end": 0.55,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "22:57",
+          "constellation": "Verseau",
+          "signe": "Poissons",
+          "recommendation": "Actions favorables aux fleurs et légumes fleurs.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        },
+        {
+          "start_time": "22:57",
+          "end_time": "00:00",
+          "constellation": "Poissons",
+          "signe": "Bélier",
+          "recommendation": "Actions favorables aux légumes feuilles.",
           "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
