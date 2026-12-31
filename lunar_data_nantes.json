@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-30T06:01:11.519508+01:00",
+  "generated_at": "2026-12-31T06:00:55.681877+01:00",
   "location": {
     "lat": "47:13:06.2",
     "lon": "-1:33:13.0"
@@ -8,33 +8,6 @@
   "show_saints_glace": false,
   "saints_glace_status": "",
   "traditional": [
-    {
-      "date_iso": "2026-12-30",
-      "date_formatted": "Mercredi 30/12/2026",
-      "saints": [
-        "St-Sabin (ou Sabinien)"
-      ],
-      "phase_percentage": 53.6,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:52",
-      "sunset": "17:25",
-      "daylight_duration": "08:32:50 (+42s)",
-      "moon_position_start": 177.71,
-      "moon_position_end": 190.88,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Vierge",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
     {
       "date_iso": "2026-12-31",
       "date_formatted": "Jeudi 31/12/2026",
@@ -524,36 +497,38 @@
           "blocked": false
         }
       ]
-    }
-  ],
-  "constellation": [
+    },
     {
-      "date_iso": "2026-12-30",
-      "date_formatted": "Mercredi 30/12/2026",
+      "date_iso": "2027-01-14",
+      "date_formatted": "Jeudi 14/01/2027",
       "saints": [
-        "St-Sabin (ou Sabinien)"
+        "St-Engelmar",
+        "St-Félix de Nole",
+        "Ste-Macrine l'Ancienne"
       ],
-      "phase_percentage": 53.6,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:52",
-      "sunset": "17:25",
-      "daylight_duration": "08:32:50 (+42s)",
-      "moon_position_start": 177.71,
-      "moon_position_end": 190.88,
+      "phase_percentage": 35.7,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:48",
+      "sunset": "17:41",
+      "daylight_duration": "08:53:13 (+1min 52s)",
+      "moon_position_start": 0.55,
+      "moon_position_end": 13.31,
       "nodes_info": [],
       "periods": [
         {
           "start_time": "00:00",
           "end_time": "00:00",
-          "constellation": "Vierge",
-          "signe": "Vierge",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
+          "constellation": "Poissons",
+          "signe": "Bélier",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
           "blocked": false
         }
       ]
-    },
+    }
+  ],
+  "constellation": [
     {
       "date_iso": "2026-12-31",
       "date_formatted": "Jeudi 31/12/2026",
@@ -1035,6 +1010,35 @@
         },
         {
           "start_time": "22:57",
+          "end_time": "00:00",
+          "constellation": "Poissons",
+          "signe": "Bélier",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-14",
+      "date_formatted": "Jeudi 14/01/2027",
+      "saints": [
+        "St-Engelmar",
+        "St-Félix de Nole",
+        "Ste-Macrine l'Ancienne"
+      ],
+      "phase_percentage": 35.7,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:48",
+      "sunset": "17:41",
+      "daylight_duration": "08:53:13 (+1min 52s)",
+      "moon_position_start": 0.55,
+      "moon_position_end": 13.31,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
           "end_time": "00:00",
           "constellation": "Poissons",
           "signe": "Bélier",
