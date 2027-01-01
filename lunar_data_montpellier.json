@@ -1,6 +1,6 @@
 {
   "success": true,
-  "generated_at": "2026-12-31T06:00:56.730614+01:00",
+  "generated_at": "2027-01-01T06:00:57.771593+01:00",
   "location": {
     "lat": "43:36:39.6",
     "lon": "3:52:36.1"
@@ -8,36 +8,6 @@
   "show_saints_glace": false,
   "saints_glace_status": "",
   "traditional": [
-    {
-      "date_iso": "2026-12-31",
-      "date_formatted": "Jeudi 31/12/2026",
-      "saints": [
-        "St-Sylvestre",
-        "Ste-Colombe de Sens",
-        "Ste-Mélanie la Jeune",
-        "St-Potentin"
-      ],
-      "phase_percentage": 43.2,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:17",
-      "sunset": "17:17",
-      "daylight_duration": "09:00:15 (+41s)",
-      "moon_position_start": 190.88,
-      "moon_position_end": 203.71,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Vierge",
-          "signe": "Balance",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
     {
       "date_iso": "2027-01-01",
       "date_formatted": "Vendredi 01/01/2027",
@@ -514,6 +484,34 @@
       "daylight_duration": "09:17:05 (+1min 36s)",
       "moon_position_start": 0.55,
       "moon_position_end": 13.31,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "00:00",
+          "constellation": "Poissons",
+          "signe": "Bélier",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-15",
+      "date_formatted": "Vendredi 15/01/2027",
+      "saints": [
+        "St-Paul l'Ermite",
+        "Ste-Tarcice"
+      ],
+      "phase_percentage": 45.9,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:14",
+      "sunset": "17:33",
+      "daylight_duration": "09:18:45 (+1min 40s)",
+      "moon_position_start": 13.31,
+      "moon_position_end": 26.43,
       "nodes_info": [],
       "periods": [
         {
@@ -530,36 +528,6 @@
   ],
   "constellation": [
     {
-      "date_iso": "2026-12-31",
-      "date_formatted": "Jeudi 31/12/2026",
-      "saints": [
-        "St-Sylvestre",
-        "Ste-Colombe de Sens",
-        "Ste-Mélanie la Jeune",
-        "St-Potentin"
-      ],
-      "phase_percentage": 43.2,
-      "cycle_trajectoire": "Lune Descendante",
-      "cycle_illumination": "Lune Décroissante",
-      "sunrise": "08:17",
-      "sunset": "17:17",
-      "daylight_duration": "09:00:15 (+41s)",
-      "moon_position_start": 190.88,
-      "moon_position_end": 203.71,
-      "nodes_info": [],
-      "periods": [
-        {
-          "start_time": "00:00",
-          "end_time": "00:00",
-          "constellation": "Vierge",
-          "signe": "Balance",
-          "recommendation": "Actions favorables aux légumes racines.",
-          "seve_info": "Sève descendante : idéal pour planter, repiquer, tailler et récolter les légumes racines.",
-          "blocked": false
-        }
-      ]
-    },
-    {
       "date_iso": "2027-01-01",
       "date_formatted": "Vendredi 01/01/2027",
       "saints": [
@@ -1035,6 +1003,34 @@
       "daylight_duration": "09:17:05 (+1min 36s)",
       "moon_position_start": 0.55,
       "moon_position_end": 13.31,
+      "nodes_info": [],
+      "periods": [
+        {
+          "start_time": "00:00",
+          "end_time": "00:00",
+          "constellation": "Poissons",
+          "signe": "Bélier",
+          "recommendation": "Actions favorables aux légumes feuilles.",
+          "seve_info": "Sève montante : idéal pour semer, greffer et récolter les fruits.",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "date_iso": "2027-01-15",
+      "date_formatted": "Vendredi 15/01/2027",
+      "saints": [
+        "St-Paul l'Ermite",
+        "Ste-Tarcice"
+      ],
+      "phase_percentage": 45.9,
+      "cycle_trajectoire": "Lune Montante",
+      "cycle_illumination": "Lune Croissante",
+      "sunrise": "08:14",
+      "sunset": "17:33",
+      "daylight_duration": "09:18:45 (+1min 40s)",
+      "moon_position_start": 13.31,
+      "moon_position_end": 26.43,
       "nodes_info": [],
       "periods": [
         {
